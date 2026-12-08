@@ -113,7 +113,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .rd-links a { display:inline-block; padding:7px 14px; border-radius:999px; background:var(--cream); color:var(--forest); font-weight:600; font-size:.9rem; transition:background .2s, color .2s; }
 .rd-links a:hover { background:var(--forest); color:#fff; }
 .rd-card .btn { margin-top:auto; align-self:flex-start; }
-.rd-mini { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:16px; margin-top:24px; }
+.rd-mini { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:24px; }
 .rd-mini-card { display:block; padding:20px 22px; border-radius:16px; background:var(--forest); color:#fff; transition:transform .3s var(--rd-ease), box-shadow .3s; }
 .rd-mini-card strong { display:block; font-size:1.15rem; color:var(--amber); }
 .rd-mini-card span { font-size:.92rem; opacity:.9; }
